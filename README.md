@@ -28,3 +28,17 @@ Nejsilnější technologická synergie leží mezi **stavební mechanizací** a 
 | **1. Vlajkový stroj + IoT základ** | 1–2 specializované stroje (např. omítačka) s vlastní řídicí jednotkou a telemetrií | Ověření značky v terénu, vyšší marže z vlastního produktu, základní B2B prodej a servis |
 | **2. Rozšíření o nářadí (OEM)** | Klíčové nářadí pod značkou Techta napojené na stejnou IoT správu flotily | Zvýšení hodnoty pro stávající zákazníky a vizuální přítomnost značky na stavbách |
 | **3. Velkoformátový 3D tisk** | Modulární 4×5 m tiskárna využívající čerpací know-how a řídicí platformu z Fáze 1 | Prémiový produkt (prodej i pronájem/služba tisku), silné PR a technologický náskok |
+
+## Podnikatelský plán
+
+| Dokument | Obsah |
+| :--- | :--- |
+| [01 — Co víme a nevíme](docs/01-co-vime-a-nevime.md) | Výchozí stav, předpoklady, otevřené otázky pro zakladatele |
+| [02 — Strategie a pořadí](docs/02-strategie-a-poradi.md) | Pořadí pilířů při kapitálu 500 tis. Kč a cíli prodeje do 6 měsíců |
+| [03 — Založení firmy](docs/03-zalozeni-firmy.md) | Dohoda zakladatelů, s. r. o., daně, ochranná známka, pojištění |
+| [04 — Certifikace a regulace](docs/04-certifikace-a-regulace.md) | CE, strojní nařízení, RED, CRA, Data Act, odpady |
+| [05 — Produkt Techta Track](docs/05-produkt-techta-track.md) | První produkt: IoT telemetrie, MVP, ceník, pilot |
+| [06 — Obchod a marketing](docs/06-obchod-a-marketing.md) | Hledání zákazníků, prodejní proces, web, servis |
+| [07 — Finance](docs/07-finance.md) | Rozpočet, zdroje financování, metriky |
+| [08 — Připravenost na prodej firmy](docs/08-pripravenost-na-prodej-firmy.md) | Due diligence, data room, co zvyšuje cenu |
+| [09 — Plán prvních 90 dní](docs/09-plan-prvnich-90-dni.md) | Úkoly po týdnech a rolích |
