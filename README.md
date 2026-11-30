@@ -42,3 +42,20 @@ Nejsilnější technologická synergie leží mezi **stavební mechanizací** a 
 | [07 — Finance](docs/07-finance.md) | Rozpočet, zdroje financování, metriky |
 | [08 — Připravenost na prodej firmy](docs/08-pripravenost-na-prodej-firmy.md) | Due diligence, data room, co zvyšuje cenu |
 | [09 — Plán prvních 90 dní](docs/09-plan-prvnich-90-dni.md) | Úkoly po týdnech a rolích |
+| [Finanční model (xlsx)](docs/financni-model.xlsx) | 24měsíční plán Techta Track se vzorci, vstupy na listu Předpoklady |
+
+### Šablony
+
+| Šablona | Použití |
+| :--- | :--- |
+| [Dohoda zakladatelů](docs/sablony/dohoda-zakladatelu.md) | Podklad pro advokáta: podíly, vesting, odchod, IP, exit |
+| [Pilotní smlouva](docs/sablony/pilotni-smlouva.md) | Smlouva s prvními zákazníky Techta Track |
+| [Rozhovor se zákazníkem](docs/sablony/rozhovor-se-zakaznikem.md) | Scénář otázek + [tabulka záznamů](docs/sablony/rozhovory.csv) |
+
+## Další složky
+
+| Složka | Obsah |
+| :--- | :--- |
+| [`brand/`](brand/README.md) | Logo, ikony, barvy, prompty pro vizuály |
+| [`web/`](web/README.md) | Statický web Techta Track |
+| `tools/` | Skripty: varianty loga, generování obrázků, finanční model |

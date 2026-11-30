@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techta — přehled o strojích a nářadí na stavbě</title>
+<meta name="description" content="Techta Track: telemetrie pro stavební stroje a nářadí. Poloha, motohodiny, servis a ochrana proti krádeži v jednom přehledu.">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/techta-icon-180.png">
+<meta property="og:title" content="Techta Track — víte, kde jsou vaše stroje">
+<meta property="og:description" content="Telemetrie pro půjčovny a stavební firmy. Pilotní program pro první firmy.">
+<meta property="og:image" content="assets/techta-icon-512.png">
+<style>
+  :root {
+    --red: #CC1A1D;
+    --red-dark: #A81417;
+    --black: #0A0A0A;
+    --ink: #161616;
+    --steel: #1F1F1F;
+    --line: #2C2C2C;
+    --text: #F2F2F2;
+    --muted: #A3A3A3;
+    --max: 1120px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--black);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(10,10,10,.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .nav img { height: 22px; display: block; }
+  .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
+  .nav ul a { text-decoration: none; color: var(--muted); font-size: 15px; }
+  .nav ul a:hover { color: var(--text); }
+  .btn {
+    display: inline-block; padding: 12px 22px;
+    background: var(--red); color: #fff; text-decoration: none;
+    font-weight: 700; border: 0; border-radius: 2px; cursor: pointer; font-size: 16px;
+  }
+  .btn:hover { background: var(--red-dark); }
+  .btn:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible {
+    outline: 3px solid #fff; outline-offset: 2px;
+  }
+  .btn-ghost { background: transparent; border: 1px solid var(--line); }
+  .btn-ghost:hover { background: var(--steel); }
+
+  .hero {
+    position: relative;
+    padding: 120px 0 110px;
+    background:
+      linear-gradient(90deg, rgba(10,10,10,.96) 0%, rgba(10,10,10,.85) 45%, rgba(10,10,10,.35) 100%),
+      var(--hero-img, linear-gradient(135deg, #1a1a1a, #0a0a0a));
+    background-size: cover; background-position: center right;
+    border-bottom: 4px solid var(--red);
+  }
+  .eyebrow { color: var(--red); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin: 0 0 14px; }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 0 0 22px; font-weight: 900; font-style: italic; letter-spacing: -.01em; max-width: 14ch; }
+  .lead { font-size: 20px; color: #D6D6D6; max-width: 46ch; margin: 0 0 34px; }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  section { padding: 96px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0 0 16px; font-weight: 900; font-style: italic; }
+  .sub { color: var(--muted); max-width: 60ch; margin: 0 0 48px; }
+
+  .grid { display: grid; gap: 2px; background: var(--line); border: 1px solid var(--line); }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .card { background: var(--ink); padding: 32px 28px; }
+  .card h3 { margin: 0 0 10px; font-size: 20px; }
+  .card p { margin: 0; color: var(--muted); }
+  .num { font-weight: 900; font-style: italic; color: var(--red); font-size: 14px; letter-spacing: .1em; margin-bottom: 14px; display: block; }
+
+  .product { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .product + .product { margin-top: 72px; }
+  .product figure {
+    margin: 0; aspect-ratio: 4/3; background: var(--steel);
+    border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden;
+  }
+  .product figure img { width: 100%; height: 100%; object-fit: cover; }
+  .product figure .ph { color: #555; font-weight: 800; font-style: italic; letter-spacing: .08em; }
+  ul.ticks { list-style: none; padding: 0; margin: 20px 0 0; }
+  ul.ticks li { padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid var(--line); }
+  ul.ticks li::before { content: ""; position: absolute; left: 0; top: 17px; width: 12px; height: 4px; background: var(--red); }
+
+  .roadmap .card { position: relative; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 8px; border: 1px solid var(--line); color: var(--muted); margin-bottom: 14px; text-transform: uppercase; letter-spacing: .08em; }
+  .tag.now { border-color: var(--red); color: #fff; background: var(--red); }
+
+  form { display: grid; gap: 16px; max-width: 640px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+  input, textarea, select {
+    font: inherit; color: var(--text); background: var(--ink);
+    border: 1px solid #3A3A3A; border-radius: 2px; padding: 12px 14px;
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  .note { font-size: 13px; color: var(--muted); }
+
+  footer { padding: 48px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
+  footer img { height: 18px; display: block; }
+
+  @media (max-width: 860px) {
+    .nav ul { display: none; }
+    .grid-3, .grid-2, .product, .row { grid-template-columns: 1fr; }
+    .product { gap: 28px; }
+    section { padding: 64px 0; }
+    .hero { padding: 80px 0 72px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" aria-label="Techta — úvod"><img src="assets/techta-wordmark-white.svg" alt="Techta"></a>
+    <nav aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="#proc">Proč Techta</a></li>
+        <li><a href="#produkty">Produkty</a></li>
+        <li><a href="#vize">Kam míříme</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#pilot">Chci do pilotu</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero" style="--hero-img: url('assets/hero.jpg')">
+    <div class="wrap">
+      <p class="eyebrow">Techta Track</p>
+      <h1>Víte, kde jsou vaše stroje?</h1>
+      <p class="lead">Telemetrie pro stavební stroje a nářadí. Poloha, motohodiny, servis a upozornění na krádež v jednom přehledu. Bez zásahu do elektroniky stroje.</p>
+      <div class="cta">
+        <a class="btn" href="#pilot">Přihlásit se do pilotu</a>
+        <a class="btn btn-ghost" href="#produkty">Jak to funguje</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="proc">
+    <div class="wrap">
+      <h2>Stroje, které nejsou vidět, nevydělávají</h2>
+      <p class="sub">Půjčovny a stavební firmy přichází o peníze na strojích, které stojí na špatné stavbě, nejedou na servis včas nebo zmizí přes noc.</p>
+      <div class="grid grid-3">
+        <div class="card"><span class="num">01</span><h3>Poloha a pohyb</h3><p>Mapa všech strojů a nářadí. Upozornění, když se stroj pohne mimo pracovní dobu nebo opustí stavbu.</p></div>
+        <div class="card"><span class="num">02</span><h3>Reálné motohodiny</h3><p>Kolik stroj skutečně běžel. Podklad pro fakturaci pronájmu i pro rozhodnutí, co dokoupit a co prodat.</p></div>
+        <div class="card"><span class="num">03</span><h3>Servis včas</h3><p>Upozornění na servisní interval podle provozu, ne podle kalendáře. Méně poruch uprostřed zakázky.</p></div>
+        <div class="card"><span class="num">04</span><h3>Montáž za 10 minut</h3><p>Dva vodiče, nebo vůbec žádné. Funguje na strojích všech značek, nové i staré.</p></div>
+        <div class="card"><span class="num">05</span><h3>Vaše data patří vám</h3><p>Export do tabulky a API. Data uložená v EU.</p></div>
+        <div class="card"><span class="num">06</span><h3>Česká podpora</h3><p>Vyvíjíme a vyrábíme v Česku. Zavoláte přímo lidem, kteří zařízení navrhli.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produkty">
+    <div class="wrap">
+      <h2>Produkty</h2>
+      <p class="sub">Dvě zařízení a jeden přehled flotily.</p>
+
+      <div class="product">
+        <figure><img src="assets/techta-track-power.jpg" alt="Telemetrická jednotka Techta Track Power" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'TRACK POWER'}))"></figure>
+        <div>
+          <p class="eyebrow">Pro stroje</p>
+          <h3 style="font-size:28px;margin:0 0 8px">Techta Track Power</h3>
+          <p class="note" style="font-size:16px">Napájení z 12/24 V stroje. Pro míchačky, omítačky, kompresory, minibagry a další stroje.</p>
+          <ul class="ticks">
+            <li>GNSS poloha a historie pohybu</li>
+            <li>Motohodiny podle chodu stroje</li>
+            <li>Detekce otřesů a neoprávněného pohybu</li>
+            <li>Odolné provedení pro prach, vodu a vibrace</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="product">
+        <figure><img src="assets/techta-track-tag.jpg" alt="Sledovací štítek Techta Track Tag na kufru s nářadím" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'TRACK TAG'}))"></figure>
+        <div>
+          <p class="eyebrow">Pro nářadí a vybavení</p>
+          <h3 style="font-size:28px;margin:0 0 8px">Techta Track Tag</h3>
+          <p class="note" style="font-size:16px">Vlastní baterie, žádné kabely. Na nářadí, kontejnery, lešení a přívěsy.</p>
+          <ul class="ticks">
+            <li>Poloha několikrát denně</li>
+            <li>Upozornění na pohyb</li>
+            <li>Dlouhá výdrž baterie</li>
+            <li>Přišroubujete nebo přilepíte za minutu</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vize" class="roadmap">
+    <div class="wrap">
+      <h2>Kam míříme</h2>
+      <p class="sub">Telemetrie je první krok. Stavíme ekosystém strojů a nářadí, které o sobě vědí.</p>
+      <div class="grid grid-2">
+        <div class="card"><span class="tag now">Teď</span><h3>Techta Track</h3><p>Telemetrie a správa flotily pro stroje všech značek.</p></div>
+        <div class="card"><span class="tag">Ve vývoji</span><h3>Stavební mechanizace</h3><p>Omítací a čerpací stroje s vlastním řízením a telemetrií v základu.</p></div>
+        <div class="card"><span class="tag">Plánujeme</span><h3>Profi nářadí</h3><p>Aku nářadí na jedné bateriové platformě, napojené na stejný přehled flotily.</p></div>
+        <div class="card"><span class="tag">Plánujeme</span><h3>Velkoformátový 3D tisk</h3><p>Portálový tisk betonu a malty pro stavební prvky i celé stavby.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pilot">
+    <div class="wrap">
+      <h2>Pilotní program</h2>
+      <p class="sub">Hledáme první půjčovny a stavební firmy. Pilot je na 2–3 měsíce za zvýhodněných podmínek, výměnou za vaši zpětnou vazbu.</p>
+      <!-- TODO: nahradit adresu skutečným e-mailem nebo formulářovou službou po založení domény -->
+      <form action="mailto:info@techta.cz" method="post" enctype="text/plain">
+        <div class="row">
+          <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required></label>
+          <label>Firma<input name="firma" autocomplete="organization" required></label>
+        </div>
+        <div class="row">
+          <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+          <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
+        </div>
+        <label>Typ firmy
+          <select name="typ">
+            <option>Půjčovna strojů</option>
+            <option>Stavební firma</option>
+            <option>Prodejce nebo servis strojů</option>
+            <option>Jiné</option>
+          </select>
+        </label>
+        <label>Kolik máte strojů a nářadí, které chcete sledovat?<textarea name="zprava"></textarea></label>
+        <p class="note">Odesláním souhlasíte se <a href="ochrana-osobnich-udaju.html">zpracováním osobních údajů</a> za účelem odpovědi na vaši poptávku.</p>
+        <div><button class="btn" type="submit">Odeslat poptávku</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/techta-wordmark-red.svg" alt="Techta">
+    <span>© 2026 Techta · <a href="ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
