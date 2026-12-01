@@ -1,17 +1,31 @@
 # Web Techta
 
-Statický web bez buildu.
+Statický web bez buildu na straně Vercelu. HTML stránky se generují lokálně.
 
 **Nasazení:** Vercel, projekt `techta` (kořenová složka `web/`). Každý push na `main` se nasadí automaticky.
 Produkční adresa: https://techta-kappa.vercel.app
 
-| Soubor | Obsah |
-| :--- | :--- |
-| `index.html` | Úvodní stránka Techta Track s pilotním formulářem |
-| `ochrana-osobnich-udaju.html` | Zásady ochrany osobních údajů (pracovní verze, doplnit údaje firmy) |
-| `assets/` | Logo, favicon a ikony; sem patří i vygenerované fotky |
+## Úpravy obsahu
+1. Upravte zdroj stránky v `tools/web_src/<stranka>.html` (první řádek = titulek, popis, aktivní položka menu).
+2. Spusťte `python tools/web_build.py`. Vygeneruje `web/*.html`, `sitemap.xml` a `robots.txt`.
+3. Commit a push na `main`.
 
-## Před spuštěním doplnit
-- [ ] Skutečný e-mail ve formuláři (`info@techta.cz` je zástupný) nebo napojení na formulářovou službu.
-- [ ] Údaje firmy v zásadách ochrany osobních údajů po založení s. r. o.
-- [x] Fotky jsou vygenerované z `brand/prompty.txt` (originály v `brand/generovane/`). Jde o ilustrační koncepty, ne skutečné produkty.
+Hlavička, patička, menu, e-mail (`EMAIL`) a adresa webu (`SITE`) jsou v `tools/web_build.py`.
+
+## Stránky
+| Stránka | Obsah |
+| :--- | :--- |
+| `index.html` | Úvod: produktová řada mechanizace, proč Techta, nabídky, Techta Track, další směry |
+| `mechanizace.html` | Katalog strojů OM 230, OM 400, ČS 400, MX 30, SP 40 s cílovými parametry |
+| `nabidky.html` | Předobjednávka první série, nákup, pronájem, financování, půjčovny, partnerství, služby, FAQ |
+| `techta-track.html` | Telemetrie, ukázka rozhraní, FAQ |
+| `naradi.html`, `3d-tisk.html` | Připravované směry s formulářem zájmu |
+| `o-nas.html`, `kontakt.html` | Firma, poptávkový formulář |
+| `ochrana-osobnich-udaju.html`, `404.html` | Právní stránka, chybová stránka |
+
+## Před ostrým spuštěním doplnit
+- [ ] Skutečný e-mail (`EMAIL` v `tools/web_build.py`). Formuláře zatím otevírají e-mailového klienta návštěvníka.
+- [ ] Telefon a sídlo na stránce Kontakt, údaje firmy v ochraně osobních údajů.
+- [ ] Vlastní doména: přidat ve Vercelu a změnit `SITE` v `tools/web_build.py`.
+- [ ] Parametry strojů po ověření na prototypech (teď jsou cílové).
+- [ ] Podmínky nabídek (záruky, výhody první série) potvrdit, než se začnou nabízet zákazníkům.

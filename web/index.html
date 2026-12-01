@@ -3,257 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Techta — přehled o strojích a nářadí na stavbě</title>
-<meta name="description" content="Techta Track: telemetrie pro stavební stroje a nářadí. Poloha, motohodiny, servis a ochrana proti krádeži v jednom přehledu.">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="assets/techta-icon-180.png">
-<meta property="og:title" content="Techta Track — víte, kde jsou vaše stroje">
-<meta property="og:description" content="Telemetrie pro půjčovny a stavební firmy. Pilotní program pro první firmy.">
-<meta property="og:image" content="assets/hero.jpg">
-<style>
-  :root {
-    --red: #CC1A1D;
-    --red-dark: #A81417;
-    --black: #0A0A0A;
-    --ink: #161616;
-    --steel: #1F1F1F;
-    --line: #2C2C2C;
-    --text: #F2F2F2;
-    --muted: #A3A3A3;
-    --max: 1120px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--black);
-    color: var(--text);
-    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  }
-  a { color: inherit; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
-
-  header {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(10,10,10,.92);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .nav img { height: 22px; display: block; }
-  .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
-  .nav ul a { text-decoration: none; color: var(--muted); font-size: 15px; }
-  .nav ul a:hover { color: var(--text); }
-  .btn {
-    display: inline-block; padding: 12px 22px;
-    background: var(--red); color: #fff; text-decoration: none;
-    font-weight: 700; border: 0; border-radius: 2px; cursor: pointer; font-size: 16px;
-  }
-  .btn:hover { background: var(--red-dark); }
-  .btn:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible {
-    outline: 3px solid #fff; outline-offset: 2px;
-  }
-  .btn-ghost { background: transparent; border: 1px solid var(--line); }
-  .btn-ghost:hover { background: var(--steel); }
-
-  .hero {
-    position: relative;
-    padding: 120px 0 110px;
-    background:
-      linear-gradient(90deg, rgba(10,10,10,.96) 0%, rgba(10,10,10,.85) 45%, rgba(10,10,10,.35) 100%),
-      var(--hero-img, linear-gradient(135deg, #1a1a1a, #0a0a0a));
-    background-size: cover; background-position: center right;
-    border-bottom: 4px solid var(--red);
-  }
-  .eyebrow { color: var(--red); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin: 0 0 14px; }
-  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 0 0 22px; font-weight: 900; font-style: italic; letter-spacing: -.01em; max-width: 14ch; }
-  .lead { font-size: 20px; color: #D6D6D6; max-width: 46ch; margin: 0 0 34px; }
-  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
-
-  section { padding: 96px 0; border-bottom: 1px solid var(--line); }
-  h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0 0 16px; font-weight: 900; font-style: italic; }
-  .sub { color: var(--muted); max-width: 60ch; margin: 0 0 48px; }
-
-  .grid { display: grid; gap: 2px; background: var(--line); border: 1px solid var(--line); }
-  .grid-3 { grid-template-columns: repeat(3, 1fr); }
-  .grid-2 { grid-template-columns: repeat(2, 1fr); }
-  .card { background: var(--ink); padding: 32px 28px; }
-  .card h3 { margin: 0 0 10px; font-size: 20px; }
-  .card p { margin: 0; color: var(--muted); }
-  .num { font-weight: 900; font-style: italic; color: var(--red); font-size: 14px; letter-spacing: .1em; margin-bottom: 14px; display: block; }
-
-  .product { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-  .product + .product { margin-top: 72px; }
-  .product figure {
-    margin: 0; aspect-ratio: 4/3; background: var(--steel);
-    border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden;
-  }
-  .product figure img { width: 100%; height: 100%; object-fit: cover; }
-  .product figure .ph { color: #555; font-weight: 800; font-style: italic; letter-spacing: .08em; }
-  ul.ticks { list-style: none; padding: 0; margin: 20px 0 0; }
-  ul.ticks li { padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid var(--line); }
-  ul.ticks li::before { content: ""; position: absolute; left: 0; top: 17px; width: 12px; height: 4px; background: var(--red); }
-
-  .roadmap .card { position: relative; }
-  .concept { display: block; width: calc(100% + 56px); margin: -32px -28px 24px; aspect-ratio: 16/9; object-fit: cover; }
-  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 8px; border: 1px solid var(--line); color: var(--muted); margin-bottom: 14px; text-transform: uppercase; letter-spacing: .08em; }
-  .tag.now { border-color: var(--red); color: #fff; background: var(--red); }
-
-  form { display: grid; gap: 16px; max-width: 640px; }
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
-  input, textarea, select {
-    font: inherit; color: var(--text); background: var(--ink);
-    border: 1px solid #3A3A3A; border-radius: 2px; padding: 12px 14px;
-  }
-  textarea { min-height: 120px; resize: vertical; }
-  .note { font-size: 13px; color: var(--muted); }
-
-  footer { padding: 48px 0; color: var(--muted); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
-  footer img { height: 18px; display: block; }
-
-  @media (max-width: 860px) {
-    .nav ul { display: none; }
-    .grid-3, .grid-2, .product, .row { grid-template-columns: 1fr; }
-    .product { gap: 28px; }
-    section { padding: 64px 0; }
-    .hero { padding: 80px 0 72px; }
-  }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+<title>Techta — stroje na omítky, potěry a směsi</title>
+<meta name="description" content="Omítací stroje, čerpadla směsí, míchačky a stříkací stroje s vlastním řízením a telemetrií v ceně. Vývoj, výroba a servis v Česku.">
+<link rel="canonical" href="https://techta-kappa.vercel.app/">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/techta-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Techta">
+<meta property="og:title" content="Techta — stroje na omítky, potěry a směsi">
+<meta property="og:description" content="Omítací stroje, čerpadla směsí, míchačky a stříkací stroje s vlastním řízením a telemetrií v ceně. Vývoj, výroba a servis v Česku.">
+<meta property="og:url" content="https://techta-kappa.vercel.app/">
+<meta property="og:image" content="https://techta-kappa.vercel.app/assets/og.jpg">
+<link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-
-<header>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+<header class="site">
   <div class="wrap nav">
-    <a href="#" aria-label="Techta — úvod"><img src="assets/techta-wordmark-white.svg" alt="Techta"></a>
-    <nav aria-label="Hlavní navigace">
+    <a class="logo" href="/" aria-label="Techta — úvod"><img src="/assets/techta-wordmark-white.svg" alt="Techta" width="120" height="22"></a>
+    <nav id="menu" aria-label="Hlavní navigace">
       <ul>
-        <li><a href="#proc">Proč Techta</a></li>
-        <li><a href="#produkty">Produkty</a></li>
-        <li><a href="#vize">Kam míříme</a></li>
+        <li><a href="/mechanizace.html">Stroje</a></li>
+        <li><a href="/nabidky.html">Nabídky a služby</a></li>
+        <li><a href="/techta-track.html">Techta Track</a></li>
+        <li><a href="/naradi.html">Nářadí</a></li>
+        <li><a href="/3d-tisk.html">3D tisk</a></li>
+        <li><a href="/o-nas.html">O nás</a></li>
+        <li class="m-only"><a href="/kontakt.html">Kontakt a poptávka</a></li>
       </ul>
     </nav>
-    <a class="btn" href="#pilot">Chci do pilotu</a>
+    <a class="btn nav-cta" href="/kontakt.html">Poptávka</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
   </div>
 </header>
-
-<main>
-  <div class="hero" style="--hero-img: url('assets/hero.jpg')">
-    <div class="wrap">
-      <p class="eyebrow">Techta Track</p>
-      <h1>Víte, kde jsou vaše stroje?</h1>
-      <p class="lead">Telemetrie pro stavební stroje a nářadí. Poloha, motohodiny, servis a upozornění na krádež v jednom přehledu. Bez zásahu do elektroniky stroje.</p>
-      <div class="cta">
-        <a class="btn" href="#pilot">Přihlásit se do pilotu</a>
-        <a class="btn btn-ghost" href="#produkty">Jak to funguje</a>
-      </div>
+<main id="obsah">
+<div class="hero" style="--hero-img: url('/assets/stroje/om-230-scena.jpg')">
+  <div class="wrap">
+    <p class="eyebrow">Stavební mechanizace</p>
+    <h1>Stroje na omítky, potěry a směsi</h1>
+    <p class="lead">Omítačky, čerpadla směsí, míchačky a stříkací stroje z ocelového rámu, se standardními díly a vlastním řízením. Telemetrie a servis v Česku jsou v ceně.</p>
+    <div class="cta">
+      <a class="btn" href="/nabidky.html#prvni-serie">Předobjednat z první série</a>
+      <a class="btn btn-ghost" href="/mechanizace.html">Prohlédnout stroje</a>
     </div>
   </div>
+</div>
 
-  <section id="proc">
-    <div class="wrap">
-      <h2>Stroje, které nejsou vidět, nevydělávají</h2>
-      <p class="sub">Půjčovny a stavební firmy přichází o peníze na strojích, které stojí na špatné stavbě, nejedou na servis včas nebo zmizí přes noc.</p>
-      <div class="grid grid-3">
-        <div class="card"><span class="num">01</span><h3>Poloha a pohyb</h3><p>Mapa všech strojů a nářadí. Upozornění, když se stroj pohne mimo pracovní dobu nebo opustí stavbu.</p></div>
-        <div class="card"><span class="num">02</span><h3>Reálné motohodiny</h3><p>Kolik stroj skutečně běžel. Podklad pro fakturaci pronájmu i pro rozhodnutí, co dokoupit a co prodat.</p></div>
-        <div class="card"><span class="num">03</span><h3>Servis včas</h3><p>Upozornění na servisní interval podle provozu, ne podle kalendáře. Méně poruch uprostřed zakázky.</p></div>
-        <div class="card"><span class="num">04</span><h3>Montáž za 10 minut</h3><p>Dva vodiče, nebo vůbec žádné. Funguje na strojích všech značek, nové i staré.</p></div>
-        <div class="card"><span class="num">05</span><h3>Vaše data patří vám</h3><p>Export do tabulky a API. Data uložená v EU.</p></div>
-        <div class="card"><span class="num">06</span><h3>Česká podpora</h3><p>Vyvíjíme a vyrábíme v Česku. Zavoláte přímo lidem, kteří zařízení navrhli.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="produkty">
-    <div class="wrap">
-      <h2>Produkty</h2>
-      <p class="sub">Dvě zařízení a jeden přehled flotily.</p>
-
-      <div class="product">
-        <figure><img src="assets/techta-track-power.jpg" alt="Telemetrická jednotka Techta Track Power" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'TRACK POWER'}))"></figure>
-        <div>
-          <p class="eyebrow">Pro stroje</p>
-          <h3 style="font-size:28px;margin:0 0 8px">Techta Track Power</h3>
-          <p class="note" style="font-size:16px">Napájení z 12/24 V stroje. Pro míchačky, omítačky, kompresory, minibagry a další stroje.</p>
-          <ul class="ticks">
-            <li>GNSS poloha a historie pohybu</li>
-            <li>Motohodiny podle chodu stroje</li>
-            <li>Detekce otřesů a neoprávněného pohybu</li>
-            <li>Odolné provedení pro prach, vodu a vibrace</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="product">
-        <figure><img src="assets/techta-track-tag.jpg" alt="Sledovací štítek Techta Track Tag na kufru s nářadím" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'TRACK TAG'}))"></figure>
-        <div>
-          <p class="eyebrow">Pro nářadí a vybavení</p>
-          <h3 style="font-size:28px;margin:0 0 8px">Techta Track Tag</h3>
-          <p class="note" style="font-size:16px">Vlastní baterie, žádné kabely. Na nářadí, kontejnery, lešení a přívěsy.</p>
-          <ul class="ticks">
-            <li>Poloha několikrát denně</li>
-            <li>Upozornění na pohyb</li>
-            <li>Dlouhá výdrž baterie</li>
-            <li>Přišroubujete nebo přilepíte za minutu</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="vize" class="roadmap">
-    <div class="wrap">
-      <h2>Kam míříme</h2>
-      <p class="sub">Telemetrie je první krok. Stavíme ekosystém strojů a nářadí, které o sobě vědí.</p>
-      <div class="grid grid-2">
-        <div class="card"><img class="concept" src="assets/hero.jpg" alt="" loading="lazy" style="object-position:right"><span class="tag now">Teď</span><h3>Techta Track</h3><p>Telemetrie a správa flotily pro stroje všech značek.</p></div>
-        <div class="card"><img class="concept" src="assets/omitacka.jpg" alt="Koncept omítacího stroje Techta" loading="lazy"><span class="tag">Ve vývoji</span><h3>Stavební mechanizace</h3><p>Omítací a čerpací stroje s vlastním řízením a telemetrií v základu.</p></div>
-        <div class="card"><img class="concept" src="assets/naradi.jpg" alt="Koncept aku vrtačky Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Profi nářadí</h3><p>Aku nářadí na jedné bateriové platformě, napojené na stejný přehled flotily.</p></div>
-        <div class="card"><img class="concept" src="assets/tiskarna-3d.jpg" alt="Koncept portálové 3D tiskárny betonu Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Velkoformátový 3D tisk</h3><p>Portálový tisk betonu a malty pro stavební prvky i celé stavby.</p></div>
-        <p class="note" style="grid-column:1/-1;background:var(--ink);margin:0;padding:12px 28px">Obrázky strojů jsou ilustrační koncepty.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="pilot">
-    <div class="wrap">
-      <h2>Pilotní program</h2>
-      <p class="sub">Hledáme první půjčovny a stavební firmy. Pilot je na 2–3 měsíce za zvýhodněných podmínek, výměnou za vaši zpětnou vazbu.</p>
-      <!-- TODO: nahradit adresu skutečným e-mailem nebo formulářovou službou po založení domény -->
-      <form action="mailto:info@techta.cz" method="post" enctype="text/plain">
-        <div class="row">
-          <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required></label>
-          <label>Firma<input name="firma" autocomplete="organization" required></label>
-        </div>
-        <div class="row">
-          <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
-          <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
-        </div>
-        <label>Typ firmy
-          <select name="typ">
-            <option>Půjčovna strojů</option>
-            <option>Stavební firma</option>
-            <option>Prodejce nebo servis strojů</option>
-            <option>Jiné</option>
-          </select>
-        </label>
-        <label>Kolik máte strojů a nářadí, které chcete sledovat?<textarea name="zprava"></textarea></label>
-        <p class="note">Odesláním souhlasíte se <a href="ochrana-osobnich-udaju.html">zpracováním osobních údajů</a> za účelem odpovědi na vaši poptávku.</p>
-        <div><button class="btn" type="submit">Odeslat poptávku</button></div>
-      </form>
-    </div>
-  </section>
-</main>
-
-<footer>
+<section>
   <div class="wrap">
-    <img src="assets/techta-wordmark-red.svg" alt="Techta">
-    <span>© 2026 Techta · <a href="ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></span>
+    <p class="eyebrow">Produktová řada</p>
+    <h2>Jeden systém pro celou mokrou stavbu</h2>
+    <p class="sub">Pět strojů, které sdílí stejné řízení, díly a telemetrii. Obsluhu naučíte jednou, náhradní díly máte pro všechny.</p>
+    <div class="grid grid-3">
+      <a class="card" href="/mechanizace.html#om-230"><img src="/assets/stroje/om-230.jpg" alt="Omítací stroj OM 230" loading="lazy"><span class="tag">230 V</span><h3>Omítačka OM 230</h3><p>Kompaktní omítačka do zásuvky. Rozložitelná, projde dveřmi i výtahem.</p><span class="more">Detail stroje</span></a>
+      <a class="card" href="/mechanizace.html#om-400"><img src="/assets/stroje/om-400.jpg" alt="Omítací stroj OM 400" loading="lazy"><span class="tag">400 V</span><h3>Omítačka OM 400</h3><p>Výkonná omítačka na velké plochy, sádrové i vápenocementové omítky.</p><span class="more">Detail stroje</span></a>
+      <a class="card" href="/mechanizace.html#cs-400"><img src="/assets/stroje/cs-400.jpg" alt="Čerpadlo směsí ČS 400" loading="lazy"><span class="tag">400 V</span><h3>Čerpadlo směsí ČS 400</h3><p>Šnekové čerpadlo na malty, potěry, anhydrit a injektáže.</p><span class="more">Detail stroje</span></a>
+      <a class="card" href="/mechanizace.html#mx-30"><img src="/assets/stroje/mx-30.jpg" alt="Průtoková míchačka MX 30" loading="lazy"><span class="tag">230 / 400 V</span><h3>Průtoková míchačka MX 30</h3><p>Plynulé míchání suchých směsí s přesným dávkováním vody.</p><span class="more">Detail stroje</span></a>
+      <a class="card" href="/mechanizace.html#sp-40"><img src="/assets/stroje/sp-40.jpg" alt="Stříkací stroj SP 40" loading="lazy"><span class="tag">230 V</span><h3>Stříkací stroj SP 40</h3><p>Nástřik tmelů, stěrek a barev. Rychlejší finální povrchy.</p><span class="more">Detail stroje</span></a>
+      <a class="card" href="/nabidky.html#sluzby"><img src="/assets/stroje/servis.jpg" alt="Servis a náhradní díly" loading="lazy"><span class="tag">Služby</span><h3>Servis a díly</h3><p>Rotory, statory, hadice a pistole skladem. Mobilní technik a náhradní stroj.</p><span class="more">Služby</span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Proč Techta</p>
+    <h2>Postavené pro stavbu, ne pro katalog</h2>
+    <p class="sub">Stroje navrhujeme podle toho, co omítkáře a půjčovny na současné technice nejvíc zdržuje.</p>
+    <div class="grid grid-3">
+      <div class="card"><span class="num">01</span><h3>Ocelový rám, žádné kompromisy</h3><p>Svařovaný rám z ocelových profilů a práškový lak. Vydrží převoz, prach i vodu.</p></div>
+      <div class="card"><span class="num">02</span><h3>Standardní díly</h3><p>Rotory, statory, hadice a spojky v běžných rozměrech. Nejste závislí na jednom dodavateli.</p></div>
+      <div class="card"><span class="num">03</span><h3>Vlastní řízení</h3><p>Řídicí jednotka hlídá dávkování vody, tlak a chod. Diagnostika poruch bez hledání.</p></div>
+      <div class="card"><span class="num">04</span><h3>Telemetrie v ceně</h3><p>Každý stroj má Techta Track: poloha, motohodiny a servisní upozornění v jednom přehledu.</p></div>
+      <div class="card"><span class="num">05</span><h3>Servis v Česku</h3><p>Díly skladem, technik u vás na stavbě a náhradní stroj, když je potřeba.</p></div>
+      <div class="card"><span class="num">06</span><h3>Férová cena</h3><p>Standardní komponenty a výroba v Česku. Platíte za stroj, ne za logo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Nabídky</p>
+    <h2>Kupte, pronajměte, nebo buďte mezi prvními</h2>
+    <p class="sub">Vyberte si, jak se ke stroji dostanete. Podmínky připravíme na míru vaší firmě.</p>
+    <div class="grid grid-4">
+      <a class="card" href="/nabidky.html#prvni-serie"><span class="tag now">První série</span><h3>Předobjednávka</h3><p>Garantovaná cena, prodloužená záruka a telemetrie zdarma pro první zákazníky.</p><span class="more">Podmínky</span></a>
+      <a class="card" href="/nabidky.html#nakup"><span class="tag">Nákup</span><h3>Koupě stroje</h3><p>Dodání, zaškolení obsluhy a 24 měsíců záruky.</p><span class="more">Podmínky</span></a>
+      <a class="card" href="/nabidky.html#pronajem"><span class="tag">Pronájem</span><h3>Krátkodobě i dlouhodobě</h3><p>Na jednu zakázku nebo na celou sezónu, se servisem v ceně.</p><span class="more">Podmínky</span></a>
+      <a class="card" href="/nabidky.html#pujcovny"><span class="tag">Pro firmy</span><h3>Půjčovny a flotily</h3><p>Flotilové ceny, díly skladem u vás a telemetrie pro fakturaci pronájmu.</p><span class="more">Podmínky</span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Techta Track</p>
+      <h2>Víte, kde stroj je a kolik běžel</h2>
+      <p class="muted">Každý stroj Techta má telemetrii od výroby. Stejnou jednotku namontujeme i na stroje jiných značek, takže máte celou flotilu v jednom přehledu.</p>
+      <ul class="ticks">
+        <li>Poloha a upozornění na pohyb mimo pracovní dobu</li>
+        <li>Skutečné motohodiny pro fakturaci a servis</li>
+        <li>Upozornění na servisní interval podle provozu</li>
+      </ul>
+      <p style="margin-top:28px"><a class="btn btn-ghost" href="/techta-track.html">Více o Techta Track</a></p>
+    </div>
+    <figure><img src="/assets/techta-track-power.jpg" alt="Telemetrická jednotka Techta Track Power" loading="lazy"></figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Další směry</p>
+    <h2>Kam Techta roste</h2>
+    <p class="sub">Mechanizace je základ. Na stejné platformě řízení a telemetrie stavíme další produkty.</p>
+    <div class="grid grid-2">
+      <a class="card" href="/naradi.html"><img class="concept" src="/assets/naradi.jpg" alt="Koncept aku vrtačky Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Profi nářadí</h3><p>Aku nářadí na jedné bateriové platformě, napojené na stejný přehled flotily.</p><span class="more">Více</span></a>
+      <a class="card" href="/3d-tisk.html"><img class="concept" src="/assets/tiskarna-3d.jpg" alt="Koncept portálové 3D tiskárny betonu Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Velkoformátový 3D tisk</h3><p>Portálový tisk betonu a malty. Čerpání směsí známe ze svých strojů.</p><span class="more">Více</span></a>
+    </div>
+    <p class="caption">Obrázky strojů jsou ilustrační koncepty. Stroje jsou ve vývoji.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Chcete stroj vyzkoušet na své stavbě?</h2>
+    <a class="btn" href="/kontakt.html">Domluvit předvedení</a>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="/assets/techta-wordmark-red.svg" alt="Techta" width="98" height="18">
+        <p>Stavební mechanizace s vlastním řízením a telemetrií. Vyvíjíme a vyrábíme v Česku.</p>
+      </div>
+      <div>
+        <h4>Stroje</h4>
+        <ul>
+          <li><a href="/mechanizace.html#om-230">Omítačka OM 230</a></li>
+          <li><a href="/mechanizace.html#om-400">Omítačka OM 400</a></li>
+          <li><a href="/mechanizace.html#cs-400">Čerpadlo směsí ČS 400</a></li>
+          <li><a href="/mechanizace.html#mx-30">Průtoková míchačka MX 30</a></li>
+          <li><a href="/mechanizace.html#sp-40">Stříkací stroj SP 40</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nabídky</h4>
+        <ul>
+          <li><a href="/nabidky.html#prvni-serie">Předobjednávka první série</a></li>
+          <li><a href="/nabidky.html#nakup">Nákup</a></li>
+          <li><a href="/nabidky.html#pronajem">Pronájem</a></li>
+          <li><a href="/nabidky.html#sluzby">Servis a díly</a></li>
+          <li><a href="/techta-track.html">Techta Track</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <ul>
+          <li><a href="/o-nas.html">O nás</a></li>
+          <li><a href="/naradi.html">Nářadí</a></li>
+          <li><a href="/3d-tisk.html">3D tisk</a></li>
+          <li><a href="/kontakt.html">Kontakt</a></li>
+          <li><a href="mailto:info@techta.cz">info@techta.cz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Techta</span>
+      <span><a href="/ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></span>
+    </div>
   </div>
 </footer>
-
+<script src="/assets/main.js" defer></script>
 </body>
 </html>

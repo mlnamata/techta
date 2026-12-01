@@ -1,0 +1,67 @@
+<!-- {"title": "Kontakt a poptávka | Techta", "desc": "Poptejte stroj, pronájem, servis nebo Techta Track. Ozveme se do dvou pracovních dnů.", "nav": ""} -->
+<div class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h1>Poptávka a kontakt</h1>
+    <p class="lead">Napište, co potřebujete. Ozveme se do dvou pracovních dnů.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap contact-grid">
+    <form class="contact" data-mailto="{{EMAIL}}" data-subject="Poptávka z webu Techta">
+      <label>Co vás zajímá
+        <select name="predmet" id="predmet">
+          <option value="stroj">Nákup stroje</option>
+          <option value="predobjednavka">Předobjednávka první série</option>
+          <option value="pronajem">Pronájem stroje</option>
+          <option value="pujcovna">Podmínky pro půjčovnu / flotilu</option>
+          <option value="servis">Servis a náhradní díly</option>
+          <option value="track">Techta Track</option>
+          <option value="partnerstvi">Partnerství (výrobce směsí, prodejce)</option>
+          <option value="tisk">3D tisk</option>
+          <option value="jine">Něco jiného</option>
+        </select>
+      </label>
+      <label>Stroj
+        <select name="stroj">
+          <option value="">Zatím nevím</option>
+          <option>Omítačka OM 230</option>
+          <option>Omítačka OM 400</option>
+          <option>Čerpadlo směsí ČS 400</option>
+          <option>Průtoková míchačka MX 30</option>
+          <option>Stříkací stroj SP 40</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required></label>
+        <label>Firma<input name="firma" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+        <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
+      </div>
+      <label>Zpráva<textarea name="zprava" placeholder="Např. jaké materiály zpracováváte, kolik strojů potřebujete, od kdy"></textarea></label>
+      <p class="note">Odesláním souhlasíte se <a href="/ochrana-osobnich-udaju.html">zpracováním osobních údajů</a> za účelem odpovědi na poptávku.</p>
+      <div><button class="btn" type="submit">Odeslat poptávku</button></div>
+      <p class="form-msg" role="status">Otevřeli jsme váš e-mailový program s připravenou zprávou. Stačí ji odeslat.</p>
+    </form>
+    <aside class="contact-info">
+      <h2 style="font-size:28px">Techta</h2>
+      <dl>
+        <dt>E-mail</dt><dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd>
+        <dt>Telefon</dt><dd class="muted">bude doplněn</dd>
+        <dt>Sídlo</dt><dd class="muted">bude doplněno po založení společnosti</dd>
+        <dt>Působnost</dt><dd>Česko a Slovensko</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+<script>
+  // Předvyplnění předmětu z odkazu ?predmet=...
+  (function () {
+    var p = new URLSearchParams(location.search).get('predmet');
+    var s = document.getElementById('predmet');
+    if (p && s && s.querySelector('option[value="' + p + '"]')) s.value = p;
+  })();
+</script>

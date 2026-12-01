@@ -1,0 +1,45 @@
+Produktová řada stavební mechanizace Techta (web). Bez textu a log, logo případně dosadit skriptem.
+
+=== omitacka_400v
+@pomer 4:3
+Photorealistic studio product photograph of a large professional 400 V plastering machine (continuous mixer and worm pump for gypsum and lime-cement plaster), concept design.
+Machine: tall upright frame welded from square steel tubes powder-coated deep black, large signal-red (#CC1A1D) material hopper on top (about 150 litre), horizontal mixing tube with a red cover, electric motors, a control box with emergency stop (red mushroom on yellow), rotary switches and a small display, two large pneumatic wheels and a folding handle. A small black rugged telematics box bolted to the frame. Water inlet with pressure gauge.
+Branding: blank, no text, no letters, no logos anywhere, no fake labels.
+Composition: three-quarter front view, machine centred, full machine visible, sharp throughout.
+Light: soft key light from upper left, rim light from right, subtle reflection on dark floor. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== cerpadlo_smesi
+@pomer 4:3
+Photorealistic studio product photograph of a mobile worm pump for mortar, screed and grout (rotor-stator pump), concept design.
+Machine: low compact chassis welded from black powder-coated steel tubes, signal-red (#CC1A1D) receiving hopper with a protective grid on top, horizontal rotor-stator pump tube with a hose coupling at the front, electric gear motor, black control box with emergency stop and pressure gauge, two solid rubber wheels and a pull handle. A small black rugged telematics box bolted to the frame.
+Branding: blank, no text, no letters, no logos anywhere.
+Composition: three-quarter side view, centred, sharp throughout.
+Light: soft key light from upper left, rim light from right. Background: seamless dark charcoal gradient with faint floor reflection.
+Purpose: product catalogue on website.
+
+=== prutokova_michacka
+@pomer 4:3
+Photorealistic studio product photograph of a continuous flow mixer for dry mortar and screed mixes, concept design.
+Machine: inclined horizontal mixing tube about 1.2 m long in signal-red (#CC1A1D) mounted on a black powder-coated steel stand with adjustable legs, a dry material hopper at the rear end, an electric motor at the back, a water inlet with flow meter and valve, a discharge spout at the front end. A small black control box with emergency stop. A small black rugged telematics box on the stand.
+Branding: blank, no text, no letters, no logos anywhere.
+Composition: side three-quarter view, whole machine visible, centred.
+Light: soft key light from upper left, rim light from right. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== strikaci_stroj
+@pomer 4:3
+Photorealistic studio product photograph of a compact spraying machine for fillers, putties and paints (airless / worm pump type), concept design.
+Machine: compact trolley frame in black powder-coated steel tube with a signal-red (#CC1A1D) hopper of about 40 litres, electric motor, pressure gauge, black high-pressure hose coiled on the frame, spray gun with extension lance hung on a hook, two wheels and telescopic handle.
+Branding: blank, no text, no letters, no logos anywhere.
+Composition: three-quarter front view, centred, sharp throughout.
+Light: soft key light from upper left, rim light from right. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== servis_dilna
+@pomer 16:9
+Photorealistic photograph inside a clean industrial service workshop for construction machinery in Central Europe.
+Scene: a black and signal-red (#CC1A1D) plastering machine stands on a workbench area with its side cover removed, a mechanic in dark workwear (seen from behind and side, face not visible) checks the pump with a torque wrench; shelves with neatly labelled spare parts boxes (labels blank), rotor-stator spare parts and hoses hanging on the wall, epoxy floor, LED panel lights.
+Composition: wide shot, machine in the right third, calm darker area on the left for text.
+Light: cool white workshop light plus warm daylight from a roller door on the left.
+Do not include: any readable text, letters, logos, brand names, visible faces.

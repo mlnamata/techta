@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt a poptávka | Techta</title>
+<meta name="description" content="Poptejte stroj, pronájem, servis nebo Techta Track. Ozveme se do dvou pracovních dnů.">
+<link rel="canonical" href="https://techta-kappa.vercel.app/kontakt.html">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/techta-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Techta">
+<meta property="og:title" content="Kontakt a poptávka | Techta">
+<meta property="og:description" content="Poptejte stroj, pronájem, servis nebo Techta Track. Ozveme se do dvou pracovních dnů.">
+<meta property="og:url" content="https://techta-kappa.vercel.app/kontakt.html">
+<meta property="og:image" content="https://techta-kappa.vercel.app/assets/og.jpg">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="Techta — úvod"><img src="/assets/techta-wordmark-white.svg" alt="Techta" width="120" height="22"></a>
+    <nav id="menu" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="/mechanizace.html">Stroje</a></li>
+        <li><a href="/nabidky.html">Nabídky a služby</a></li>
+        <li><a href="/techta-track.html">Techta Track</a></li>
+        <li><a href="/naradi.html">Nářadí</a></li>
+        <li><a href="/3d-tisk.html">3D tisk</a></li>
+        <li><a href="/o-nas.html">O nás</a></li>
+        <li class="m-only"><a href="/kontakt.html">Kontakt a poptávka</a></li>
+      </ul>
+    </nav>
+    <a class="btn nav-cta" href="/kontakt.html">Poptávka</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</header>
+<main id="obsah">
+<div class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h1>Poptávka a kontakt</h1>
+    <p class="lead">Napište, co potřebujete. Ozveme se do dvou pracovních dnů.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap contact-grid">
+    <form class="contact" data-mailto="info@techta.cz" data-subject="Poptávka z webu Techta">
+      <label>Co vás zajímá
+        <select name="predmet" id="predmet">
+          <option value="stroj">Nákup stroje</option>
+          <option value="predobjednavka">Předobjednávka první série</option>
+          <option value="pronajem">Pronájem stroje</option>
+          <option value="pujcovna">Podmínky pro půjčovnu / flotilu</option>
+          <option value="servis">Servis a náhradní díly</option>
+          <option value="track">Techta Track</option>
+          <option value="partnerstvi">Partnerství (výrobce směsí, prodejce)</option>
+          <option value="tisk">3D tisk</option>
+          <option value="jine">Něco jiného</option>
+        </select>
+      </label>
+      <label>Stroj
+        <select name="stroj">
+          <option value="">Zatím nevím</option>
+          <option>Omítačka OM 230</option>
+          <option>Omítačka OM 400</option>
+          <option>Čerpadlo směsí ČS 400</option>
+          <option>Průtoková míchačka MX 30</option>
+          <option>Stříkací stroj SP 40</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required></label>
+        <label>Firma<input name="firma" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+        <label>Telefon<input type="tel" name="telefon" autocomplete="tel"></label>
+      </div>
+      <label>Zpráva<textarea name="zprava" placeholder="Např. jaké materiály zpracováváte, kolik strojů potřebujete, od kdy"></textarea></label>
+      <p class="note">Odesláním souhlasíte se <a href="/ochrana-osobnich-udaju.html">zpracováním osobních údajů</a> za účelem odpovědi na poptávku.</p>
+      <div><button class="btn" type="submit">Odeslat poptávku</button></div>
+      <p class="form-msg" role="status">Otevřeli jsme váš e-mailový program s připravenou zprávou. Stačí ji odeslat.</p>
+    </form>
+    <aside class="contact-info">
+      <h2 style="font-size:28px">Techta</h2>
+      <dl>
+        <dt>E-mail</dt><dd><a href="mailto:info@techta.cz">info@techta.cz</a></dd>
+        <dt>Telefon</dt><dd class="muted">bude doplněn</dd>
+        <dt>Sídlo</dt><dd class="muted">bude doplněno po založení společnosti</dd>
+        <dt>Působnost</dt><dd>Česko a Slovensko</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+<script>
+  // Předvyplnění předmětu z odkazu ?predmet=...
+  (function () {
+    var p = new URLSearchParams(location.search).get('predmet');
+    var s = document.getElementById('predmet');
+    if (p && s && s.querySelector('option[value="' + p + '"]')) s.value = p;
+  })();
+</script>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="/assets/techta-wordmark-red.svg" alt="Techta" width="98" height="18">
+        <p>Stavební mechanizace s vlastním řízením a telemetrií. Vyvíjíme a vyrábíme v Česku.</p>
+      </div>
+      <div>
+        <h4>Stroje</h4>
+        <ul>
+          <li><a href="/mechanizace.html#om-230">Omítačka OM 230</a></li>
+          <li><a href="/mechanizace.html#om-400">Omítačka OM 400</a></li>
+          <li><a href="/mechanizace.html#cs-400">Čerpadlo směsí ČS 400</a></li>
+          <li><a href="/mechanizace.html#mx-30">Průtoková míchačka MX 30</a></li>
+          <li><a href="/mechanizace.html#sp-40">Stříkací stroj SP 40</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nabídky</h4>
+        <ul>
+          <li><a href="/nabidky.html#prvni-serie">Předobjednávka první série</a></li>
+          <li><a href="/nabidky.html#nakup">Nákup</a></li>
+          <li><a href="/nabidky.html#pronajem">Pronájem</a></li>
+          <li><a href="/nabidky.html#sluzby">Servis a díly</a></li>
+          <li><a href="/techta-track.html">Techta Track</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Firma</h4>
+        <ul>
+          <li><a href="/o-nas.html">O nás</a></li>
+          <li><a href="/naradi.html">Nářadí</a></li>
+          <li><a href="/3d-tisk.html">3D tisk</a></li>
+          <li><a href="/kontakt.html">Kontakt</a></li>
+          <li><a href="mailto:info@techta.cz">info@techta.cz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Techta</span>
+      <span><a href="/ochrana-osobnich-udaju.html">Ochrana osobních údajů</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
