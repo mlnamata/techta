@@ -22,11 +22,11 @@ SITE = "https://techta-kappa.vercel.app"  # po připojení domény změnit na ht
 EMAIL = "info@techta.cz"  # zástupná adresa, nahradit skutečnou
 
 NAV = [
-    ("stroje", "mechanizace.html", "Stroje"),
-    ("nabidky", "nabidky.html", "Nabídky a služby"),
+    ("stroje", "mechanizace.html", "Stavební stroje"),
+    ("cnc", "cnc-stroje.html", "CNC stroje"),
+    ("obrabeni", "cnc-obrabeni.html", "CNC obrábění"),
+    ("nabidky", "nabidky.html", "Nabídky"),
     ("track", "techta-track.html", "Techta Track"),
-    ("naradi", "naradi.html", "Nářadí"),
-    ("tisk", "3d-tisk.html", "3D tisk"),
     ("onas", "o-nas.html", "O nás"),
 ]
 
@@ -77,10 +77,10 @@ LAYOUT = """<!doctype html>
     <div class="foot">
       <div>
         <img src="/assets/techta-wordmark-red.svg" alt="Techta" width="98" height="18">
-        <p>Stavební mechanizace s vlastním řízením a telemetrií. Vyvíjíme a vyrábíme v Česku.</p>
+        <p>Stavební mechanizace a CNC stroje s vlastním řízením a telemetrií. CNC obrábění na zakázku. Vyvíjíme a vyrábíme v Česku.</p>
       </div>
       <div>
-        <h4>Stroje</h4>
+        <h4>Stavební stroje</h4>
         <ul>
           <li><a href="/mechanizace.html#om-230">Omítačka OM 230</a></li>
           <li><a href="/mechanizace.html#om-400">Omítačka OM 400</a></li>
@@ -90,11 +90,22 @@ LAYOUT = """<!doctype html>
         </ul>
       </div>
       <div>
+        <h4>CNC</h4>
+        <ul>
+          <li><a href="/cnc-stroje.html#fr-600">Frézka FR 600</a></li>
+          <li><a href="/cnc-stroje.html#vc-1000">Obráběcí centrum VC 1000</a></li>
+          <li><a href="/cnc-stroje.html#so-300">Soustruh SO 300</a></li>
+          <li><a href="/cnc-stroje.html#pr-2030">Portálová frézka PR 2030</a></li>
+          <li><a href="/cnc-stroje.html#pl-1530">Plazma PL 1530</a></li>
+          <li><a href="/cnc-obrabeni.html">CNC obrábění na zakázku</a></li>
+        </ul>
+      </div>
+      <div>
         <h4>Nabídky</h4>
         <ul>
           <li><a href="/nabidky.html#prvni-serie">Předobjednávka první série</a></li>
-          <li><a href="/nabidky.html#nakup">Nákup</a></li>
-          <li><a href="/nabidky.html#pronajem">Pronájem</a></li>
+          <li><a href="/nabidky.html#nakup">Nákup a pronájem</a></li>
+          <li><a href="/nabidky.html#cnc">Nabídky pro CNC</a></li>
           <li><a href="/nabidky.html#sluzby">Servis a díly</a></li>
           <li><a href="/techta-track.html">Techta Track</a></li>
         </ul>

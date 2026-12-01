@@ -27,7 +27,7 @@
       if (nav.classList.contains('open') && !e.target.closest('header.site')) setMenu(false);
     });
     // Zavřít při přechodu na širší obrazovku (otočení tabletu)
-    var mq = window.matchMedia('(min-width: 861px)');
+    var mq = window.matchMedia('(min-width: 1081px)');
     var onChange = function (m) { if (m.matches) setMenu(false); };
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else if (mq.addListener) mq.addListener(onChange); // starší Safari

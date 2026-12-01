@@ -1,0 +1,62 @@
+Produktová řada CNC Techta (web). Bez textu a log na strojích.
+
+=== cnc_frezka_fr600
+@pomer 4:3
+Photorealistic studio product photograph of a compact CNC vertical milling machine for small workshops, concept design.
+Machine: fully enclosed machine about 1.6 m wide, sheet metal enclosure painted matte deep black with signal-red (#CC1A1D) accent panels on the sliding front doors frame, large polycarbonate window in the sliding doors showing the work table, vise and spindle inside, a swivel control panel on an arm at the right with a blank screen, keyboard area and red emergency stop, a chip tray at the bottom, levelling feet. Clean industrial design, chamfered edges.
+Branding: blank, no text, no letters, no logos, blank screen.
+Composition: three-quarter front view, whole machine visible, centred, sharp throughout.
+Light: soft key light from upper left, rim light from right, subtle reflection on dark floor. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== cnc_centrum_vc1000
+@pomer 4:3
+Photorealistic studio product photograph of an industrial vertical machining center (CNC) for engineering companies, concept design.
+Machine: large fully enclosed machine about 2.5 m wide and 2.6 m tall, matte black enclosure with signal-red (#CC1A1D) vertical accent stripe at the door edges and a red top section, wide sliding doors with large windows showing the table and spindle, tool changer carousel visible through a side window, swivel control panel with a blank screen and red emergency stop on the right, chip conveyor exiting at the back side, coolant tank.
+Branding: blank, no text, no letters, no logos, blank screen.
+Composition: three-quarter front view, whole machine, centred.
+Light: soft key light from upper left, rim light from right. Background: seamless dark charcoal gradient with faint floor reflection.
+Purpose: product catalogue on website.
+
+=== cnc_soustruh_so300
+@pomer 4:3
+Photorealistic studio product photograph of a compact slant-bed CNC lathe, concept design.
+Machine: fully enclosed CNC lathe about 2 m wide, matte black enclosure with signal-red (#CC1A1D) accent around the sliding door window, window shows a three-jaw chuck and a turret tool holder inside, control panel with blank screen and red emergency stop on the right side, chip tray at the bottom.
+Branding: blank, no text, no letters, no logos, blank screen.
+Composition: three-quarter front view, whole machine, centred.
+Light: soft key light from upper left, rim light from right. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== cnc_portal_pr2030
+@pomer 4:3
+Photorealistic photograph of a large CNC router (gantry milling machine) for wood, plastics, aluminium composite panels and signs, concept design, in a clean workshop.
+Machine: flat vacuum table about 2 m by 3 m with a grey phenolic surface, a sturdy black steel gantry with signal-red (#CC1A1D) side plates spanning the table, spindle with dust extraction shoe on the gantry, linear tool changer rack at the table edge, a sheet of white plastic panel on the table with neatly cut letter-free geometric shapes, flexible dust hose going up, separate control pendant on a stand with blank screen.
+Branding: blank, no text, no letters, no logos.
+Composition: three-quarter elevated view showing the whole table and gantry.
+Light: bright clean workshop light, soft shadows, grey epoxy floor, blurred background.
+Purpose: product catalogue on website.
+
+=== cnc_plazma_pl1530
+@pomer 4:3
+Photorealistic photograph of a CNC plasma cutting table in a metal workshop, concept design.
+Machine: steel slat table 1.5 m by 3 m with a water or downdraft bed, black steel gantry with signal-red (#CC1A1D) side plates, plasma torch cutting a steel sheet with bright arc and sparks, some finished cut steel brackets lying on the side, control console with blank screen on a stand.
+Branding: blank, no text, no letters, no logos.
+Composition: three-quarter view at standing eye level, gantry in the centre.
+Light: dim workshop with the bright plasma arc as key light, warm sparks, cool ambient light.
+Purpose: product catalogue on website.
+
+=== cnc_obrabeni_dily
+@pomer 16:9
+Photorealistic close-up photograph for a contract CNC machining service.
+Scene: precision machined metal parts laid out neatly on a dark grey steel workbench: anodised aluminium housings, stainless steel flanges, turned steel shafts with threads, a brass fitting, a black POM plastic part; a digital caliper and a technical drawing sheet (lines only, no readable text) partly visible; in the softly blurred background the lit interior of a CNC machine with coolant mist.
+Composition: wide shot, parts in the right two thirds, calmer darker area on the left for text overlay, shallow depth of field.
+Light: soft cool overhead light with crisp specular highlights on metal, a subtle red (#CC1A1D) accent light from the right.
+Do not include: any readable text, letters, numbers, logos or brand names.
+
+=== cnc_hero_dilna
+@pomer 21:9
+Wide cinematic photograph inside a modern Central European machining workshop, for a website hero background.
+Scene: a row of three enclosed black CNC machines with signal-red (#CC1A1D) accents, one with its door window lit from inside showing a spindle cutting with coolant spray; clean grey epoxy floor, overhead LED lines, a pallet with machined parts in the foreground right.
+Composition: left 45 % of the frame darker and calm for headline text, main interest on the right, eye-level 35 mm look.
+Light: cool industrial light with warm accents from inside the machine.
+Do not include: any text, letters, logos, brand names, people's faces.

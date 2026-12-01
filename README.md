@@ -1,6 +1,6 @@
 # Techta
 
-Průmyslový ekosystém spojující stavební mechanizaci, profesionální nářadí, velkoformátový 3D tisk a vlastní IoT správu flotily.
+Průmyslový ekosystém spojující stavební mechanizaci, CNC stroje a obrábění na zakázku, profesionální nářadí, velkoformátový 3D tisk a vlastní IoT správu flotily. Hlavní pilíře: stavební mechanizace a CNC.
 
 ## Základní profil značky
 
@@ -14,6 +14,7 @@ Průmyslový ekosystém spojující stavební mechanizaci, profesionální nář
 
 | Pilíř | Příklady produktů | Model výroby | Hlavní výzvy a rizika |
 | :--- | :--- | :--- | :--- |
+| **CNC stroje a obrábění** | CNC frézky, obráběcí centra, soustruhy, portálové frézky, plazmy; CNC obrábění na zakázku | Vlastní vývoj a modulární výroba (svařované rámy, běžné vedení, vřetena a řízení); obrábění na vlastních strojích | Přesnost a tuhost konstrukce, kalibrace, servis u zákazníka, konkurence zavedených výrobců |
 | **Běžné a profi nářadí** | Aku vrtačky, brusky, pily, bourací kladiva | OEM / ODM (výroba u partnera podle vlastního zadání a designu) | Držení skladu, servisní síť, jednotná bateriová platforma |
 | **Stavební mechanizace** | Omítací stroje, čerpadla směsí, stříkací a míchací stroje | Vlastní vývoj a modulární výroba (ocelové rámy, standardní motory/čerpadla, vlastní řízení) | Certifikace (CE, bezpečnost strojů), mechanická odolnost v prachu a vlhkosti |
 | **Extrémní 3D tiskárny (4×5 m+)** | Portálové tiskárny pro beton/maltu nebo plastový granulát | Zakázkový vývoj / modulární stavebnice (portálová konstrukce, tisková hlava/extrudér) | Tuhost rámu při velkém rozpětí, doprava a kalibrace v terénu, ladění tiskových směsí |
