@@ -1,0 +1,26 @@
+Odstranění textu z vizuálů, aby šlo dosadit skutečné logo (tools/vlozit_logo.py).
+
+=== techta_track_power_cisty
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130500/01_techta_track_power.png
+Edit this image: remove all text and lettering (the word TECHTA and any other letters) so those surfaces are clean and blank, continuing the original material, texture, colour and lighting seamlessly. Keep everything else in the image identical: composition, objects, lighting, background. Do not add anything.
+
+=== techta_track_tag_cisty
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130256/02_techta_track_tag.png
+Edit this image: remove all text and lettering (the word TECHTA and any other letters) so those surfaces are clean and blank, continuing the original material, texture, colour and lighting seamlessly. Keep everything else in the image identical: composition, objects, lighting, background. Do not add anything.
+
+=== omitacka_koncept_cisty
+@pomer 16:9
+@ref brand/generovane/2026-12-01_130256/03_omitacka_koncept.png
+Edit this image: remove all text and lettering (the word TECHTA and any other letters) so those surfaces are clean and blank, continuing the original material, texture, colour and lighting seamlessly. Keep everything else in the image identical: composition, objects, lighting, background. Do not add anything.
+
+=== tiskarna_3d_koncept_cisty
+@pomer 16:9
+@ref brand/generovane/2026-12-01_130256/04_tiskarna_3d_koncept.png
+Edit this image: remove all text and lettering (the word TECHTA and any other letters) so those surfaces are clean and blank, continuing the original material, texture, colour and lighting seamlessly. Keep everything else in the image identical: composition, objects, lighting, background. Do not add anything. The black sign panel on the top beam stays, only blank.
+
+=== aku_vrtacka_koncept_cisty
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130256/05_aku_vrtacka_koncept.png
+Edit this image: remove all text and lettering (the word TECHTA and any other letters) so those surfaces are clean and blank, continuing the original material, texture, colour and lighting seamlessly. Keep everything else in the image identical: composition, objects, lighting, background. Do not add anything. The black label panel on the motor housing stays, only blank.

@@ -31,7 +31,12 @@ Jen vybrané obrázky: přidat `--jen nazev1,nazev2`. Výstup jde do `brand/gene
 ## Vygenerované vizuály (`generovane/`)
 Originály z Gemini (gemini-3-pro-image), každý běh ve vlastní složce s datem. Upravené verze pro web jsou ve `web/assets/`.
 
-Známé omezení: model píše nápis TECHTA na produktech rovným písmem místo kurzívy loga. Pro koncepty to stačí. Pro tiskové materiály logo na produkt dosadit ručně z `logo/`.
+Logo na produktech: model píše nápis rovným písmem místo kurzívy loga, i když dostane logo jako obrázek. Proto postup ve třech krocích:
+1. `brand/prompty.txt` vygeneruje vizuál.
+2. `brand/prompty-bez-textu.txt` nechá model nápis odstranit (čistý povrch).
+3. `python tools/vlozit_logo.py <slozka_bez_textu> <vystup>` vloží skutečné logo z `logo/` s perspektivou. Umístění (rohy povrchu) se nastavuje v hlavičce skriptu.
+
+Hotové vizuály se skutečným logem: `generovane/2026-12-01_logo/`.
 
 ## Sociální sítě (`socialni-site/`)
 - `linkedin-banner-1584x396.jpg`: úvodní obrázek firemní stránky LinkedIn.

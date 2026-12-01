@@ -1,0 +1,32 @@
+Úprava vygenerovaných vizuálů: nahradit rovný nápis TECHTA skutečným logem (kurzíva).
+První @ref je upravovaná fotka, druhý @ref je logo.
+
+=== techta_track_power_logo
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130500/01_techta_track_power.png
+@ref brand/logo/techta-logo-white-on-black.png
+Edit the first image. Replace only the white text "TECHTA" on the lid of the device with the logo from the second image: the exact same letterforms, heavy italic letters slanted forward, white. Treat the logo as a flat graphic laser-etched onto the lid: follow the lid's perspective and lighting, same size and position as the current text. Ignore the black background of the logo image, use only the white letters. Keep everything else in the first image pixel-identical: composition, device, lighting, background, LED, screws, cable. Do not add any other text.
+
+=== techta_track_tag_logo
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130256/02_techta_track_tag.png
+@ref brand/logo/techta-logo-white-on-black.png
+Edit the first image. Replace only the white text "TECHTA" on the small black tracking tag with the logo from the second image: the exact same letterforms, heavy italic letters slanted forward, white. Treat the logo as a flat print on the tag, follow its perspective, same size and position as the current text. Ignore the black background of the logo image, use only the white letters. Keep everything else in the first image identical. Do not add any other text.
+
+=== omitacka_koncept_logo
+@pomer 16:9
+@ref brand/generovane/2026-12-01_130256/03_omitacka_koncept.png
+@ref brand/logo/techta-logo-white-on-black.png
+Edit the first image. Replace only the large white text "TECHTA" on the red hopper with the logo from the second image: the exact same letterforms, heavy italic letters slanted forward, white. Treat the logo as a flat decal following the curvature and perspective of the red hopper, same size and position as the current text. Also replace the tiny "TECHTA" text on the black telematics box on the frame with the same logo, small. Ignore the black background of the logo image, use only the white letters. Keep everything else in the first image identical. Do not add any other text.
+
+=== tiskarna_3d_koncept_logo
+@pomer 16:9
+@ref brand/generovane/2026-12-01_130256/04_tiskarna_3d_koncept.png
+@ref brand/logo/techta-logo-white-on-black.png
+Edit the first image. Replace only the white text "TECHTA" on the black sign on the top beam of the portal with the logo from the second image: the exact same letterforms, heavy italic letters slanted forward, white on black. Follow the perspective of the sign, same size and position as the current text. Keep everything else in the first image identical. Do not add any other text.
+
+=== aku_vrtacka_koncept_logo
+@pomer 4:3
+@ref brand/generovane/2026-12-01_130256/05_aku_vrtacka_koncept.png
+@ref brand/logo/techta-logo-white-on-black.png
+Edit the first image. Replace only the white text "TECHTA" on the motor housing of the drill with the logo from the second image: the exact same letterforms, heavy italic letters slanted forward, white. Treat the logo as a flat print following the housing's perspective, same size and position as the current text. Ignore the black background of the logo image, use only the white letters. Keep everything else in the first image identical. Do not add any other text.
