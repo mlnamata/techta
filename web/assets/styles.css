@@ -24,7 +24,7 @@ body {
 img { max-width: 100%; }
 a { color: inherit; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
-.skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #000; padding: 8px 12px; z-index: 100; }
+.skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #000; padding: 12px 16px; min-height: 44px; z-index: 100; }
 .skip:focus { left: 8px; }
 
 /* Hlavička */
@@ -238,3 +238,99 @@ footer.site { padding: 56px 0 40px; color: var(--muted); font-size: 14px; }
 .card > img.concept:first-child { aspect-ratio: 16/9; }
 .m-only { display: none; }
 @media (max-width: 860px) { .m-only { display: block; } .m-only a { color: var(--red) !important; font-weight: 700; } }
+
+/* ===== Kompatibilita se zařízeními ===== */
+
+/* iOS Safari: bez automatického zvětšování písma na šířku, bez šedého záblesku při klepnutí */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { -webkit-tap-highlight-color: rgba(204, 26, 29, .25); }
+header.site { -webkit-backdrop-filter: blur(6px); }
+
+/* iPhone s výřezem na šířku: obsah mimo výřez a zaoblené rohy */
+.wrap {
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+}
+footer.site { padding-bottom: max(40px, env(safe-area-inset-bottom)); }
+
+/* Formuláře: jednotný vzhled na iOS/Android, písmo min. 16 px (iOS jinak přibližuje) */
+input, textarea, select { font-size: max(16px, 1em); -webkit-appearance: none; appearance: none; }
+select {
+  background-image: linear-gradient(45deg, transparent 50%, #aaa 50%), linear-gradient(135deg, #aaa 50%, transparent 50%);
+  background-position: calc(100% - 20px) 50%, calc(100% - 14px) 50%;
+  background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right: 40px;
+}
+input[type="checkbox"], input[type="radio"] { -webkit-appearance: auto; appearance: auto; }
+
+/* Dotyková zařízení: všechny ovládací prvky alespoň 44 px */
+@media (pointer: coarse) {
+  .nav .logo { display: inline-flex; align-items: center; min-height: 44px; }
+  .nav ul a { display: inline-flex; align-items: center; min-height: 44px; }
+  .foot a { display: inline-flex; align-items: center; min-height: 44px; }
+  .foot li { margin: 0; }
+  .copy a { display: inline-flex; align-items: center; min-height: 44px; }
+  .card .more { padding: 10px 0 6px; }
+  table.specs a { display: inline-flex; align-items: center; min-height: 44px; }
+  .contact-info dd a { display: inline-flex; align-items: center; min-height: 44px; }
+  .btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
+}
+
+/* Hover efekty jen tam, kde existuje myš (na dotyku zůstávají „přilepené“) */
+@media (hover: none) {
+  a.card:hover { background: var(--ink); }
+  .btn:hover { background: var(--red); }
+  .btn-ghost:hover { background: transparent; }
+  .band .btn:hover { background: #fff; }
+}
+
+/* Mobilní menu: posouvatelné, když se nevejde (telefon na šířku) */
+@media (max-width: 860px) {
+  .nav nav { max-height: calc(100vh - 64px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .nav nav ul { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
+}
+
+/* Telefon na šířku a nízká okna: menší úvodní bloky */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { padding: 48px 0; }
+  .page-hero { padding: 40px 0 32px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); }
+  .lead { font-size: 17px; margin-bottom: 24px; }
+  section { padding: 48px 0; }
+}
+
+/* Velmi úzké telefony (320 px) */
+@media (max-width: 360px) {
+  .card { padding: 24px 20px; }
+  .card > img:first-child, .card > .ph:first-child { width: calc(100% + 40px); margin: -24px -20px 20px; }
+  .concept { width: calc(100% + 40px); margin: -24px -20px 20px; }
+  .steps li { padding: 24px 20px; }
+  .cta .btn { width: 100%; }
+  .band .btn { width: 100%; }
+}
+
+/* Velké monitory: širší obsah a o něco větší písmo */
+@media (min-width: 1800px) {
+  :root { --max: 1320px; }
+  body { font-size: 18px; }
+}
+
+/* Režim vysokého kontrastu (Windows) */
+@media (forced-colors: active) {
+  .btn, .card, .tag, .grid { border: 1px solid CanvasText; }
+  ul.ticks li::before, .num { forced-color-adjust: auto; }
+}
+
+/* Tisk (např. nabídky a parametry strojů) */
+@media print {
+  :root { --black: #fff; --ink: #fff; --steel: #f2f2f2; --line: #ccc; --text: #000; --muted: #333; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  header.site, .menu-btn, .band, .cta, form, .skip, footer.site .foot { display: none !important; }
+  .hero, .page-hero { background: none !important; padding: 0 0 12pt; border: 0; }
+  section { padding: 12pt 0; break-inside: avoid-page; }
+  a { color: #000; text-decoration: none; }
+  .card, .split figure { break-inside: avoid; }
+  img { max-height: 8cm; }
+  .eyebrow { color: #000; }
+}
+/* Mobilní menu: odkazy přes celou šířku (přebíjí dotykové pravidlo výše) */
+@media (max-width: 860px) { .nav ul a { display: flex; width: 100%; } }
