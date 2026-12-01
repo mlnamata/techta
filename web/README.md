@@ -1,6 +1,9 @@
 # Web Techta
 
-Statický web bez buildu. Stačí nahrát složku `web/` na libovolný hosting (např. Vercel, Netlify, GitHub Pages).
+Statický web bez buildu.
+
+**Nasazení:** Vercel, projekt `techta` (kořenová složka `web/`). Každý push na `main` se nasadí automaticky.
+Produkční adresa: https://techta-kappa.vercel.app
 
 | Soubor | Obsah |
 | :--- | :--- |
