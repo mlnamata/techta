@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="assets/techta-icon-180.png">
 <meta property="og:title" content="Techta Track — víte, kde jsou vaše stroje">
 <meta property="og:description" content="Telemetrie pro půjčovny a stavební firmy. Pilotní program pro první firmy.">
-<meta property="og:image" content="assets/techta-icon-512.png">
+<meta property="og:image" content="assets/hero.jpg">
 <style>
   :root {
     --red: #CC1A1D;
@@ -95,6 +95,7 @@
   ul.ticks li::before { content: ""; position: absolute; left: 0; top: 17px; width: 12px; height: 4px; background: var(--red); }
 
   .roadmap .card { position: relative; }
+  .concept { display: block; width: calc(100% + 56px); margin: -32px -28px 24px; aspect-ratio: 16/9; object-fit: cover; }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 8px; border: 1px solid var(--line); color: var(--muted); margin-bottom: 14px; text-transform: uppercase; letter-spacing: .08em; }
   .tag.now { border-color: var(--red); color: #fff; background: var(--red); }
 
@@ -208,10 +209,11 @@
       <h2>Kam míříme</h2>
       <p class="sub">Telemetrie je první krok. Stavíme ekosystém strojů a nářadí, které o sobě vědí.</p>
       <div class="grid grid-2">
-        <div class="card"><span class="tag now">Teď</span><h3>Techta Track</h3><p>Telemetrie a správa flotily pro stroje všech značek.</p></div>
-        <div class="card"><span class="tag">Ve vývoji</span><h3>Stavební mechanizace</h3><p>Omítací a čerpací stroje s vlastním řízením a telemetrií v základu.</p></div>
-        <div class="card"><span class="tag">Plánujeme</span><h3>Profi nářadí</h3><p>Aku nářadí na jedné bateriové platformě, napojené na stejný přehled flotily.</p></div>
-        <div class="card"><span class="tag">Plánujeme</span><h3>Velkoformátový 3D tisk</h3><p>Portálový tisk betonu a malty pro stavební prvky i celé stavby.</p></div>
+        <div class="card"><img class="concept" src="assets/hero.jpg" alt="" loading="lazy" style="object-position:right"><span class="tag now">Teď</span><h3>Techta Track</h3><p>Telemetrie a správa flotily pro stroje všech značek.</p></div>
+        <div class="card"><img class="concept" src="assets/omitacka.jpg" alt="Koncept omítacího stroje Techta" loading="lazy"><span class="tag">Ve vývoji</span><h3>Stavební mechanizace</h3><p>Omítací a čerpací stroje s vlastním řízením a telemetrií v základu.</p></div>
+        <div class="card"><img class="concept" src="assets/naradi.jpg" alt="Koncept aku vrtačky Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Profi nářadí</h3><p>Aku nářadí na jedné bateriové platformě, napojené na stejný přehled flotily.</p></div>
+        <div class="card"><img class="concept" src="assets/tiskarna-3d.jpg" alt="Koncept portálové 3D tiskárny betonu Techta" loading="lazy"><span class="tag">Plánujeme</span><h3>Velkoformátový 3D tisk</h3><p>Portálový tisk betonu a malty pro stavební prvky i celé stavby.</p></div>
+        <p class="note" style="grid-column:1/-1;background:var(--ink);margin:0;padding:12px 28px">Obrázky strojů jsou ilustrační koncepty.</p>
       </div>
     </div>
   </section>

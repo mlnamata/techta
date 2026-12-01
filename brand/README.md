@@ -27,3 +27,12 @@ python tools/prompty.py brand/prompty.txt --model gemini-3-pro-image-preview
 ```
 
 Jen vybrané obrázky: přidat `--jen nazev1,nazev2`. Výstup jde do `brand/generovane/<datum_cas>/`. Potřebuje klíč Gemini API (`GEMINI_API_KEY` v prostředí nebo v `.env`).
+
+## Vygenerované vizuály (`generovane/`)
+Originály z Gemini (gemini-3-pro-image), každý běh ve vlastní složce s datem. Upravené verze pro web jsou ve `web/assets/`.
+
+Známé omezení: model píše nápis TECHTA na produktech rovným písmem místo kurzívy loga. Pro koncepty to stačí. Pro tiskové materiály logo na produkt dosadit ručně z `logo/`.
+
+## Sociální sítě (`socialni-site/`)
+- `linkedin-banner-1584x396.jpg`: úvodní obrázek firemní stránky LinkedIn.
+- `x-banner-1500x500.jpg`: záhlaví profilu X/Twitter, použitelné i jinde.

@@ -11,4 +11,4 @@ Statický web bez buildu. Stačí nahrát složku `web/` na libovolný hosting (
 ## Před spuštěním doplnit
 - [ ] Skutečný e-mail ve formuláři (`info@techta.cz` je zástupný) nebo napojení na formulářovou službu.
 - [ ] Údaje firmy v zásadách ochrany osobních údajů po založení s. r. o.
-- [ ] Fotky: `assets/hero.jpg`, `assets/techta-track-power.jpg`, `assets/techta-track-tag.jpg` (vygenerují se z `brand/prompty.txt`). Dokud chybí, web zobrazí tmavé zástupné plochy.
+- [x] Fotky jsou vygenerované z `brand/prompty.txt` (originály v `brand/generovane/`). Jde o ilustrační koncepty, ne skutečné produkty.

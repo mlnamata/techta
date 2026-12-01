@@ -6,7 +6,7 @@ Barvy značky: signální červená #CC1A1D, téměř černá #0A0A0A, bílá. I
 @ref brand/logo/techta-wordmark-white.png
 Studio product photograph of a rugged industrial telematics unit for construction machinery, named "Techta Track Power".
 Object: a compact rectangular enclosure about 12 x 8 x 4 cm, made of matte black glass-filled polyamide with a machined dark anodised aluminium lid held by four stainless steel Torx screws. Chamfered edges, subtle reinforcing ribs on the sides, two mounting flanges with slotted holes. One sealed M12 cable gland with a short black cable on the side. A thin signal-red (#CC1A1D) accent line runs around the lid edge. A small status LED window glows soft green.
-Branding: the white italic wordmark from the reference image is laser-etched on the lid, centred, exactly as in the reference; spell it exactly TECHTA. No other text, no fake certification marks.
+Branding: the white italic wordmark from the reference image is laser-etched on the lid, centred, exactly as in the reference; spell it exactly TECHTA. The letters must be heavy, condensed and strongly slanted forward (italic, about 12 degrees), with angular cuts, copying the letterforms of the reference image exactly; not an upright font. No other text, no fake certification marks.
 Composition: three-quarter view from slightly above, product centred, filling about 60 % of the frame, sharp focus across the whole object.
 Light: large soft key light from upper left, narrow rim light from behind right that outlines the edges, gentle reflection on a dark concrete surface.
 Background: dark charcoal gradient, seamless.
@@ -16,7 +16,7 @@ Purpose: website product image and sales brochure. Photorealistic, high detail, 
 @pomer 4:3
 @ref brand/logo/techta-wordmark-white.png
 Photorealistic close-up of a small battery-powered asset tracking tag, "Techta Track Tag", screwed onto the side of a heavy-duty black plastic power-tool case that stands on a dusty plywood floor of a construction site.
-Tag: flat rounded-rectangle puck about 6 x 4 x 1.5 cm, matte black, recessed signal-red (#CC1A1D) border, the white italic wordmark from the reference image printed small in the centre, spelled exactly TECHTA. Two stainless screws. No other text.
+Tag: flat rounded-rectangle puck about 6 x 4 x 1.5 cm, matte black, recessed signal-red (#CC1A1D) border, the white italic wordmark from the reference image printed small in the centre, spelled exactly TECHTA. The letters must be heavy, condensed and strongly slanted forward (italic, about 12 degrees), with angular cuts, copying the letterforms of the reference image exactly; not an upright font. Two stainless screws. No other text.
 Composition: macro product shot, tag in the right third of the frame in sharp focus, shallow depth of field, the case handle and blurred site background (scaffolding, warm work lights) on the left.
 Light: late afternoon warm sunlight from the left plus cool fill, fine dust particles visible in the light.
 Purpose: website and social media. No people, no hands, no brand names other than Techta.
@@ -26,7 +26,7 @@ Purpose: website and social media. No people, no hands, no brand names other tha
 @ref brand/logo/techta-wordmark-white.png
 Photorealistic concept render of a mobile plastering machine (mortar pump and mixer for spraying plaster) designed for the Techta brand.
 Machine: compact frame welded from square steel tubes, powder-coated deep black, with a signal-red (#CC1A1D) hopper and mixing tube on top, two large rubber wheels and a folding handle for moving it like a wheelbarrow. Electric motor and worm pump visible at the lower side, a black material hose coiled on a hook. A small control panel with an emergency stop button (red mushroom on yellow), a rotary dial and a small monochrome display. A Techta Track telematics box (black, rugged) bolted to the frame.
-Branding: the white italic wordmark from the reference image on the side of the red hopper, spelled exactly TECHTA. No other text or logos.
+Branding: the white italic wordmark from the reference image on the side of the red hopper, spelled exactly TECHTA. The letters must be heavy, condensed and strongly slanted forward (italic, about 12 degrees), with angular cuts, copying the letterforms of the reference image exactly; not an upright font. No other text or logos.
 Scene: inside an unfinished residential interior with grey block walls, part of the wall freshly sprayed with white plaster, some dust and plaster splashes on the concrete floor.
 Composition: three-quarter front view at waist height, machine on the right half, empty wall space on the left for text overlay.
 Light: daylight from a window on the left, soft shadows, realistic materials (scratches on powder coat, slight plaster residue).
@@ -37,7 +37,7 @@ Purpose: website hero and investor presentation. No people.
 @ref brand/logo/techta-wordmark-white.png
 Photorealistic concept image of a large-format gantry 3D printer for concrete on an outdoor construction site.
 Printer: rectangular portal frame about 5 m wide, 4 m long and 3.5 m high, made of black steel truss beams with signal-red (#CC1A1D) end carriages and print-head carriage, running on steel rails on a levelled gravel bed. The print head extrudes grey concrete in neat layers, the lower half of a curved single-storey wall with visible layer lines is already printed. A hose leads from the print head to a mixing and pumping unit standing next to the frame, black with a red hopper.
-Branding: the white italic wordmark from the reference image on the top beam of the portal, spelled exactly TECHTA. No other text.
+Branding: the white italic wordmark from the reference image on the top beam of the portal, spelled exactly TECHTA. The letters must be heavy, condensed and strongly slanted forward (italic, about 12 degrees), with angular cuts, copying the letterforms of the reference image exactly; not an upright font. No other text.
 Scene: Central European construction site, early morning, light mist, pine trees and a few finished houses in the background.
 Composition: wide shot from a low angle at the front-left corner, whole portal visible, horizon in the lower third.
 Light: low warm sun from behind right creating rim light on the frame and long shadows; cool bluish fill.
@@ -48,7 +48,7 @@ Purpose: investor presentation and website. No people, no visible brand names ot
 @ref brand/logo/techta-wordmark-white.png
 Studio product photograph of a professional cordless hammer drill concept for the Techta brand.
 Tool: compact brushless drill with a matte black housing, signal-red (#CC1A1D) accents on the motor housing and on the trigger guard, black rubber overmoulding on the grip, metal 13 mm chuck, side handle detached. Attached is a slide-on battery pack, black with a red latch and a small four-segment charge indicator. A small black tracking tag is integrated into the battery's side.
-Branding: the white italic wordmark from the reference image on the motor housing side, spelled exactly TECHTA. No other text, no voltage labels, no other logos.
+Branding: the white italic wordmark from the reference image on the motor housing side, spelled exactly TECHTA. The letters must be heavy, condensed and strongly slanted forward (italic, about 12 degrees), with angular cuts, copying the letterforms of the reference image exactly; not an upright font. No other text, no voltage labels, no other logos.
 Composition: side profile turned 20 degrees toward camera, centred, tool fills 65 % of frame, sharp throughout.
 Light: soft box from upper left, crisp rim light from right, faint reflection on a dark surface.
 Background: seamless dark charcoal gradient.
