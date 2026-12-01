@@ -18,7 +18,7 @@ Hlavička, patička, menu, e-mail (`EMAIL`) a adresa webu (`SITE`) jsou v `tools
 | `index.html` | Úvod: dva pilíře (stavební mechanizace, CNC), produktové řady, proč Techta, nabídky, Techta Track, další směry |
 | `cnc-stroje.html` | Katalog CNC: FR 600, VC 1000, SO 300, PR 2030, PL 1530 s cílovými parametry |
 | `cnc-obrabeni.html` | CNC obrábění na zakázku s poptávkovým formulářem |
-| `mechanizace.html` | Katalog strojů OM 230, OM 400, ČS 400, MX 30, SP 40 s cílovými parametry |
+| `mechanizace.html` | Omítací roboti OR 3 a OR 6, systém omítačka + robot, katalog strojů OM 230, OM 400, ČS 400, MX 30, SP 40 s cílovými parametry |
 | `nabidky.html` | Předobjednávka první série, nákup, pronájem, financování, půjčovny, partnerství, služby, FAQ |
 | `techta-track.html` | Telemetrie, ukázka rozhraní, FAQ |
 | `naradi.html`, `3d-tisk.html` | Připravované směry s formulářem zájmu |

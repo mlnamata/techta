@@ -1,0 +1,26 @@
+Omítací roboti Techta (web). Bez textu a log.
+
+=== robot_or3_studio
+@pomer 4:3
+Photorealistic studio product photograph of an automatic wall plastering robot (wall rendering machine), concept design.
+Machine: a mobile base about 1 m by 0.7 m on four lockable castor wheels with levelling screw feet, matte black powder-coated steel frame; from the base rises a vertical aluminium and steel mast about 2.8 m tall with signal-red (#CC1A1D) side covers; on the mast a carriage moves up and down carrying a red material hopper (about 40 litres) with a long horizontal stainless steel screed / trowel plate about 80 cm wide facing forward; a black control box with a small blank touchscreen, emergency stop (red mushroom on yellow) and a laser level unit on the base. Compact, clean industrial design.
+Branding: blank, no text, no letters, no logos, blank screen.
+Composition: three-quarter front view, whole machine visible including the top of the mast, centred, sharp throughout.
+Light: soft key light from upper left, rim light from right, subtle reflection on dark floor. Background: seamless dark charcoal gradient.
+Purpose: product catalogue on website.
+
+=== robot_or3_stavba
+@pomer 16:9
+Photorealistic photograph of an automatic wall plastering robot working on a construction site in a residential building interior.
+Scene: the robot (black base on wheels, tall vertical mast with signal-red covers, carriage with red hopper and wide stainless trowel plate) stands close to a grey block wall; the carriage is halfway up and leaves behind a perfectly flat fresh band of grey-white plaster; the unplastered part of the wall shows grey blocks; a black hose leads from the hopper to a red and black plastering pump machine standing further back; bags of dry plaster mix on a pallet (no readable text), a work light, dust in the air.
+Composition: wide shot, robot in the right half, calmer area on the left for text, eye level.
+Light: daylight from a window on the left plus warm work light, soft shadows.
+Do not include: any readable text, letters, logos or brand names, people's faces.
+
+=== robot_or6_hala
+@pomer 4:3
+Photorealistic photograph of a larger automatic plastering robot with a tall telescopic mast about 6 m high working on a high wall inside a new industrial hall.
+Machine: wider black steel base on wheels with outriggers, tall red (#CC1A1D) telescopic mast, carriage with a hopper and a 1 m wide trowel plate near the top of the wall, fresh flat plaster band below it, the rest of the wall bare concrete blocks.
+Composition: low angle view emphasising height, whole mast visible.
+Light: cool daylight from high windows, haze.
+Do not include: any readable text, letters, logos or brand names, people.
